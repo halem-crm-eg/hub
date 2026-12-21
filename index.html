@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبدالحليم الديب — كل شغلي في لينك واحد</title>
+<meta name="description" content="عبدالحليم الديب، مدير إداري وتشغيلي. إدارة تشغيل وتحصيل، توظيف وتأهيل، إدارة صفحات ومحتوى، وتعليق صوتي. الأسعار مكتوبة، والشغل والنماذج في نفس الصفحة.">
+<meta property="og:title" content="عبدالحليم الديب — كل شغلي في لينك واحد">
+<meta property="og:description" content="خدمات إدارية وتشغيلية بأسعار مكتوبة، وشغل حقيقي تقدر تفتحه.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="img/book-cover.jpg">
+<meta name="theme-color" content="#0f1c2e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f1c2e'/><text x='32' y='44' font-size='34' font-family='Tahoma' text-anchor='middle' fill='%23c9a227'>ح</text></svg>">
+<style>
+:root{
+  --ink:#0f1c2e;
+  --ink-soft:#24374f;
+  --paper:#f8f6f1;
+  --card:#ffffff;
+  --gold:#b98b2f;
+  --line:#e5ded1;
+  --muted:#5c6675;
+  --green:#1f9d55;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Segoe UI","Noto Sans Arabic","Tahoma",system-ui,-apple-system,sans-serif;
+  font-size:17px;
+  line-height:1.75;
+}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+
+/* header */
+.top{
+  position:sticky;top:0;z-index:20;
+  background:rgba(15,28,46,.96);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:10px 18px}
+.top .name{color:#fff;font-weight:700;font-size:15px;letter-spacing:.2px}
+.top .name small{display:block;font-weight:400;font-size:11.5px;color:#b9c4d2;letter-spacing:0}
+.top a.cta{
+  background:var(--gold);color:#121e30;text-decoration:none;
+  font-size:13.5px;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap;
+}
+
+/* hero */
+.hero{
+  background-color:var(--ink);
+  background-image:radial-gradient(120% 90% at 80% 0%,#1c3049 0%,#0f1c2e 55%);
+  color:#fff;
+  padding:44px 0 40px;
+  border-bottom:3px solid var(--gold);
+}
+.hero .kicker{
+  display:inline-block;font-size:12.5px;letter-spacing:1.5px;
+  color:var(--gold);border:1px solid rgba(201,162,39,.45);
+  padding:4px 12px;border-radius:999px;margin-bottom:18px
+}
+.hero h1{font-size:31px;line-height:1.35;margin:0 0 10px;font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{margin:0 0 8px;color:#dbe2ec;font-size:16.5px}
+.hero p.sub{margin:0 0 24px;color:#9fb0c6;font-size:15px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  text-decoration:none;font-weight:700;font-size:15.5px;
+  padding:13px 22px;border-radius:12px;border:1px solid transparent;
+}
+.btn.wa{background:var(--green);color:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.line{background:#fff;color:var(--ink);border-color:var(--line)}
+
+/* sections */
+section{padding:38px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.sec-head h2{font-size:23px;margin:0;font-weight:800}
+.sec-head .num{
+  font-size:12px;color:var(--gold);font-weight:700;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 9px;
+}
+.sec-sub{margin:0 0 20px;color:var(--muted);font-size:15px}
+
+/* about */
+.about{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:20px 22px;margin-top:26px;font-size:16px;color:var(--ink)
+}
+.about p{color:var(--ink-soft)}
+.about strong{color:var(--ink)}
+.about .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.about .facts span{
+  font-size:13px;background:#f4efe4;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:4px 12px
+}
+
+/* services */
+.svc{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:18px 20px;margin-bottom:14px;
+}
+.svc h3{margin:0 0 6px;font-size:18.5px;font-weight:800;line-height:1.5}
+.svc .what{margin:0 0 10px;color:var(--ink-soft);font-size:15.5px}
+.svc ul{margin:0 0 14px;padding-inline-start:18px;color:var(--muted);font-size:15px}
+.svc ul li{margin-bottom:4px}
+.svc .foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:12px}
+.price{font-weight:800;font-size:20px;color:var(--ink)}
+.price small{font-weight:600;font-size:12.5px;color:var(--muted);display:block;line-height:1.4}
+.svc .foot a{font-size:14px;font-weight:700;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(185,139,47,.35)}
+
+.more{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.more h4{margin:0 0 10px;font-size:15px;color:var(--muted);font-weight:700}
+.more ul{list-style:none;margin:0;padding:0}
+.more li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #f1ece1;font-size:15.2px}
+.more li:last-child{border-bottom:0}
+.more li b{white-space:nowrap;color:var(--ink)}
+
+/* work */
+.work{display:grid;gap:12px}
+.work-card{
+  display:block;text-decoration:none;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:16px 18px;position:relative;overflow:hidden;
+}
+.work-card:before{
+  content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:4px;background:var(--gold)
+}
+.work-card h3{margin:0 0 4px;font-size:17px;font-weight:800}
+.work-card p{margin:0;color:var(--muted);font-size:14.8px}
+.work-card .go{position:absolute;inset-inline-end:16px;top:16px;color:var(--gold);font-size:18px}
+
+.book{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.book img{width:104px;height:auto;border-radius:8px;box-shadow:0 6px 18px rgba(15,28,46,.18);flex:0 0 auto}
+.book h3{margin:0 0 4px;font-size:17.5px}
+.book p{margin:0 0 8px;color:var(--muted);font-size:14.8px}
+.book a{font-size:14.5px;font-weight:700;color:var(--gold);text-decoration:none}
+
+/* channels */
+.ch{display:grid;gap:10px}
+.ch a{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  text-decoration:none;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:14px 16px
+}
+.ch .t{font-weight:800;font-size:16px}
+.ch .d{display:block;color:var(--muted);font-size:13.8px;font-weight:400;margin-top:2px}
+.ch .badge{
+  font-size:11.5px;font-weight:700;color:var(--ink-soft);
+  background:#f4efe4;border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap
+}
+
+/* cv */
+.cv{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cv a{
+  text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:16px;text-align:center
+}
+.cv a b{display:block;font-size:15.5px;margin-bottom:2px}
+.cv a span{font-size:12.5px;color:var(--muted)}
+
+/* contact */
+.contact{
+  background:var(--ink);color:#fff;border-radius:18px;padding:26px 22px;margin-top:34px
+}
+.contact h2{margin:0 0 6px;font-size:21px}
+.contact p{margin:0 0 18px;color:#b9c4d2;font-size:15px}
+.contact .btns{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+footer a{color:var(--muted)}
+
+@media (max-width:420px){
+  .hero h1{font-size:27px}
+  .cv{grid-template-columns:1fr}
+  .book{gap:12px}
+  .book img{width:84px}
+}
+@media (prefers-reduced-motion:no-preference){
+  a{transition:transform .12s ease, border-color .12s ease}
+  .svc:hover,.work-card:hover,.ch a:hover{border-color:#d9cdb6}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="name">عبدالحليم الديب<small>مدير إداري وتشغيلي</small></div>
+    <a class="cta" href="https://wa.me/201091216644?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%84">واتساب</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">مصر · شغل أونلاين لأي مكان</span>
+    <h1>كل شغلي،<br><span>في لينك واحد.</span></h1>
+    <p class="lead">مدير إداري وتشغيلي. بشتغل في تشغيل وتحصيل، توظيف، إدارة صفحات ومحتوى، وتعليق صوتي.</p>
+    <p class="sub">الأسعار مكتوبة تحت، وكل خدمة ليها صفحتها اللي فيها التفاصيل الكاملة قبل أي دفع.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/201091216644?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%84">اتكلم معايا على واتساب</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/abdelhalim-eldeeb/" target="_blank" rel="noopener">لينكدإن</a>
+    </div>
+
+    <div class="about">
+      <p style="margin:0">اشتغلت سنين في تشغيل قرى سياحية ومشروعات مقاولات: أقسام كاملة تحت إيدي، تسليم وحدات على مراحل، موردين وعقود ومناقصات. سلمت <strong>٨٠٠٠ وحدة على ٣ سنوات</strong> في قرى سياحية وكمبوندات. ودلوقتي بنفس الترتيب بشغّل محتوى: قنوات يوتيوب وتيك توك، ومتجر أونلاين.</p>
+      <div class="facts">
+        <span>إدارة تشغيل</span>
+        <span>تحصيل ومتابعة عملاء</span>
+        <span>موارد بشرية وتوظيف</span>
+        <span>إدارة صفحات ومحتوى</span>
+        <span>تعليق صوتي</span>
+        <span>Excel وتقارير</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="services">
+    <div class="sec-head"><h2>اللي بعمله، وسعره</h2><span class="num">خدمات</span></div>
+    <p class="sec-sub">كل سعر مكتوب هنا هو نفس السعر المنشور على صفحة الخدمة. مفيش رقم مخفي ولا مفاوضة بعد كده.</p>
+
+    <article class="svc">
+      <h3>إدارة تشغيل: نظام متابعة عملاء وتحصيل</h3>
+      <p class="what">بتحوّل شغل نشاطك من كلام وواتساب وملفات مبعترة لنظام واحد يشتغل عليه أي حد في الفريق.</p>
+      <ul>
+        <li>خريطة إجراءات مكتوبة: البيع، التسليم، التحصيل، الشكاوى.</li>
+        <li>ملف متابعة عملاء على Excel أو <span style="white-space:nowrap;direction:ltr;display:inline-block">Google Sheets</span>.</li>
+        <li>لوحة مؤشرات أسبوعية وقوالب جاهزة للاستخدام.</li>
+        <li>جلسة تدريب ساعة على النظام.</li>
+      </ul>
+      <div class="foot">
+        <div class="price">75$<small>تسليم ٧ أيام</small></div>
+        <a href="https://nafezly.com/service/119627" target="_blank" rel="noopener">تفاصيل الخدمة والطلب</a>
+      </div>
+    </article>
+
+    <article class="svc">
+      <h3>إدارة صفحتك: خطة محتوى شهرية ونشر ومتابعة</h3>
+      <p class="what">الصفحة بتفضل شغالة كل يوم، مش بوست كل فين وفين.</p>
+      <ul>
+        <li>خطة محتوى شهرية جاهزة للنشر.</li>
+        <li>كتابة البوستات ونشرها.</li>
+        <li>رد يومي على رسايل وتعليقات العملاء.</li>
+        <li>تقرير شهري بالأرقام اللي اتغيرت.</li>
+      </ul>
+      <div class="foot">
+        <div class="price">100$<small>شهريًا</small></div>
+        <a href="https://nafezly.com/service/119630" target="_blank" rel="noopener">تفاصيل الخدمة والطلب</a>
+      </div>
+    </article>
+
+    <article class="svc">
+      <h3>توظيف وتأهيل: من الإعلان لأول أسبوع عمل</h3>
+      <p class="what">الشخص الصح يخش يشتغل من أول يوم، مش ياخد شهر يتعلم دور الموظف اللي مشي.</p>
+      <ul>
+        <li>وصف وظيفي وإعلان وظيفة.</li>
+        <li>فرز السير الذاتية ومقابلات أولية.</li>
+        <li>خطة أول أسبوع للشخص الجديد.</li>
+      </ul>
+      <div class="foot">
+        <div class="price">50$<small>تسليم ٦ أيام</small></div>
+        <a href="https://nafezly.com/service/119626" target="_blank" rel="noopener">تفاصيل الخدمة والطلب</a>
+      </div>
+    </article>
+
+    <article class="svc">
+      <h3>تعليق صوتي إعلاني بالعربية</h3>
+      <p class="what">تسجيل جاهز للنشر، فصحى أو مصري، بالفهم والوقف الصح للجملة الإعلانية.</p>
+      <ul>
+        <li>تسجيل بجودة نضيفة وجاهز للمونتاج.</li>
+        <li>اختيار الفصحى أو اللهجة المصرية.</li>
+        <li>مراجعة واحدة على النطق والوقف.</li>
+      </ul>
+      <div class="foot">
+        <div class="price">20$<small>للإعلان</small></div>
+        <a href="https://nafezly.com/service/122305" target="_blank" rel="noopener">تفاصيل الخدمة والطلب</a>
+      </div>
+    </article>
+
+    <div class="more">
+      <h4>وحاجات تانية منشورة على نفذلي</h4>
+      <ul>
+        <li><span>لوحة تحكم Excel للإيرادات والمصروفات بالعربي</span><b>15$</b></li>
+        <li><span>تصميم إعلاني للسوشيال ميديا جاهز للنشر</span><b>25$</b></li>
+        <li><span>شعار وهوية بصرية كاملة</span><b>20$</b></li>
+        <li><span>كتابة سيرة ذاتية بتنسيق ATS، عربي أو إنجليزي</span><b>5$</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="sec-head"><h2>شغل تقدر تفتحه</h2><span class="num">مش صور</span></div>
+    <p class="sec-sub">حاجات عملتها بنفسي وشغالة دلوقتي. دوس عليها وشوفها من موبايلك.</p>
+
+    <div class="book">
+      <div>
+        <h3>كتاب «عقدك النفسية»</h3>
+        <p>كتابي الأول: البنود اللي بنمشي عليها وإحنا مش واخدين بالنا، وإزاي نعيد التفاوض عليها. متاح للقراءة أونلاين.</p>
+        <a href="https://hatlymasr.pages.dev/book">اقرأ الكتاب</a>
+      </div>
+      <img src="img/book-cover.jpg" alt="غلاف كتاب عقدك النفسية" loading="lazy" width="550" height="575">
+    </div>
+
+    <div class="work" style="margin-top:12px">
+      <a class="work-card" href="https://hatlymasr.pages.dev" target="_blank" rel="noopener">
+        <span class="go">↗</span>
+        <h3>متجر هاتلي</h3>
+        <p>متجر أونلاين كامل: أقسام، صفحات منتجات، وسلة شراء. بنيته وشغّلته من الأول للآخر.</p>
+      </a>
+      <a class="work-card" href="https://www.youtube.com/@business.besaraha" target="_blank" rel="noopener">
+        <span class="go">↗</span>
+        <h3>سلسلة «من الطالب للمصنع»</h3>
+        <p>سلسلة حلقات قصيرة عن الفلوس والشغل: السكريبت، التصوير، المونتاج، والنشر.</p>
+      </a>
+      <a class="work-card" href="https://nafezly.com/u/halem_eldeeb" target="_blank" rel="noopener">
+        <span class="go">↗</span>
+        <h3>صفحتي على نفذلي</h3>
+        <p>كل الخدمات والتقييمات في مكان واحد، والدفع محفوظ بضمان المنصة.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="sec-head"><h2>القنوات اللي بشتغل عليها</h2><span class="num">محتوى</span></div>
+    <p class="sec-sub">قنوات بشغّلها بنفسي، من الفكرة للنشر.</p>
+    <div class="ch">
+      <a href="https://www.youtube.com/@business.besaraha" target="_blank" rel="noopener">
+        <span><span class="t">بيزنس بصراحة</span><span class="d">شغل وفلوس بالعربي، على يوتيوب وتيك توك</span></span>
+        <span class="badge">يوتيوب</span>
+      </a>
+      <a href="https://www.youtube.com/@korazone_tv" target="_blank" rel="noopener">
+        <span><span class="t">كورة زون</span><span class="d">نتايج وتحليل الكورة المصرية والأوروبية</span></span>
+        <span class="badge">يوتيوب</span>
+      </a>
+      <a href="https://www.youtube.com/@EnglishStepEdu" target="_blank" rel="noopener">
+        <span><span class="t">إنجلش ستيب</span><span class="d">دروس إنجليزي من الصفر، بمسارات مرقّمة</span></span>
+        <span class="badge">يوتيوب</span>
+      </a>
+      <a href="https://hatlymasr.pages.dev" target="_blank" rel="noopener">
+        <span><span class="t">هاتلي</span><span class="d">متجر أونلاين للمنتجات المختارة</span></span>
+        <span class="badge">متجر</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="cv">
+    <div class="sec-head"><h2>السي في</h2><span class="num">PDF</span></div>
+    <p class="sec-sub">نسختين، عربي وإنجليزي، بنفس الترتيب والمعلومات.</p>
+    <div class="cv">
+      <a href="cv/Abdelhalem-Eldeeb-CV-AR.pdf" download>
+        <b>السيرة الذاتية بالعربي</b>
+        <span>PDF · جاهزة للطبع</span>
+      </a>
+      <a href="cv/Abdelhalem-Eldeeb-CV-EN.pdf" download>
+        <b>CV — English</b>
+        <span>PDF · ATS friendly</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>عايز تبدأ حاجة؟</h2>
+      <p>ابعتلي على واتساب إيه اللي محتاجه، وأنا أقولك الخدمة المناسبة وسعرها ومدة التسليم قبل أي دفع.</p>
+      <div class="btns">
+        <a class="btn wa" href="https://wa.me/201091216644?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%84">واتساب</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/abdelhalim-eldeeb/" target="_blank" rel="noopener">لينكدإن</a>
+        <a class="btn ghost" href="https://nafezly.com/u/halem_eldeeb" target="_blank" rel="noopener">نفذلي</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © ٢٠٢٦ عبدالحليم الديب · <a href="https://wa.me/201091216644">واتساب</a> · <a href="https://www.linkedin.com/in/abdelhalim-eldeeb/">لينكدإن</a>
+</footer>
+
+</body>
+</html>
